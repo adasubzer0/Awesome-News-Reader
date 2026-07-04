@@ -1,0 +1,281 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f7f8;
+  --panel: #ffffff;
+  --ink: #172026;
+  --muted: #5c6870;
+  --line: #d9dee2;
+  --accent: #1f6f8b;
+  --accent-dark: #15546a;
+  --critical: #9d1c20;
+  --high: #bd4b16;
+  --medium: #8b6f16;
+  --low: #416b42;
+  --info: #496170;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+}
+
+.topbar {
+  align-items: center;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  padding: 22px clamp(16px, 4vw, 48px);
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.logo {
+  border-radius: 8px;
+  height: 52px;
+  width: auto;
+}
+
+.category-tabs {
+  margin: 18px 0 14px;
+}
+
+.published-date {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.eyebrow {
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.1;
+  margin: 0;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 20px clamp(14px, 3vw, 32px) 48px;
+}
+
+.actions,
+.tabs,
+.status-strip,
+.story-head {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+button,
+.button {
+  align-items: center;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 700;
+  min-height: 40px;
+  padding: 8px 13px;
+  text-decoration: none;
+}
+
+button:hover,
+.button:hover {
+  background: var(--accent-dark);
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+.ghost,
+.tab {
+  background: #fff;
+  color: var(--accent-dark);
+}
+
+.ghost:hover,
+.tab:hover,
+.tab.active {
+  background: #e8f3f7;
+  color: var(--accent-dark);
+}
+
+.status-strip {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  justify-content: space-between;
+  margin-bottom: 14px;
+  min-height: 44px;
+  padding: 10px 14px;
+}
+
+.tabs {
+  margin-bottom: 14px;
+}
+
+.tab {
+  min-height: 36px;
+}
+
+.story-list {
+  display: grid;
+  gap: 10px;
+}
+
+.story {
+  align-items: stretch;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr auto;
+  padding: 14px;
+}
+
+.story-main {
+  min-width: 0;
+}
+
+.story-head {
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.severity,
+.source {
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+}
+
+.source {
+  background: #edf0f2;
+  color: var(--muted);
+}
+
+.severity.critical {
+  background: #fde7e8;
+  color: var(--critical);
+}
+
+.severity.high {
+  background: #fdebdc;
+  color: var(--high);
+}
+
+.severity.medium {
+  background: #f8f0d4;
+  color: var(--medium);
+}
+
+.severity.low {
+  background: #e5f0e5;
+  color: var(--low);
+}
+
+.severity.informational {
+  background: #e7eef2;
+  color: var(--info);
+}
+
+h2 {
+  font-size: 18px;
+  line-height: 1.25;
+  margin: 0 0 7px;
+}
+
+.summary,
+.software {
+  color: var(--muted);
+  line-height: 1.35;
+  margin: 0 0 8px;
+}
+
+.software {
+  color: var(--accent-dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.source-link {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.toggle {
+  align-self: center;
+  background: #fff;
+  color: var(--accent-dark);
+  min-width: 122px;
+}
+
+.toggle.selected {
+  background: var(--accent);
+  color: #fff;
+}
+
+.empty {
+  background: #fff;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  padding: 28px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .topbar,
+  .story {
+    align-items: stretch;
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    display: grid;
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+
+  .toggle {
+    justify-content: center;
+    width: 100%;
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "cybersecurity": [
+    { "name": "The Hacker News", "url": "https://thehackernews.com/", "feed": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/", "feed": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "KrebsOnSecurity", "url": "https://krebsonsecurity.com/", "feed": "https://krebsonsecurity.com/feed/" },
+    { "name": "Dark Reading", "url": "https://www.darkreading.com/", "feed": "https://www.darkreading.com/rss.xml" },
+    { "name": "The Record", "url": "https://therecord.media/", "feed": "https://therecord.media/feed" },
+    { "name": "SANS Internet Storm Center", "url": "https://isc.sans.edu/", "feed": "https://isc.sans.edu/rssfeed.xml" },
+    { "name": "SecurityWeek", "url": "https://www.securityweek.com/", "feed": "https://www.securityweek.com/feed/" },
+    { "name": "GBHackers", "url": "https://gbhackers.com/", "feed": "https://gbhackers.com/feed/" },
+    { "name": "eSecurity Planet", "url": "https://www.esecurityplanet.com/", "feed": "https://www.esecurityplanet.com/feed/" },
+    { "name": "CISA Cybersecurity Advisories", "url": "https://www.cisa.gov/news-events/cybersecurity-advisories", "feed": "https://www.cisa.gov/cybersecurity-advisories/all.xml" },
+    { "name": "Anthropic News", "url": "https://www.anthropic.com/news", "feed": "https://www.anthropic.com/news/rss.xml" },
+    { "name": "Google DeepMind Research", "url": "https://deepmind.google/research/" },
+    { "name": "OpenAI News", "url": "https://openai.com/news/", "feed": "https://openai.com/news/rss.xml" },
+    { "name": "Simon Willison Security", "url": "https://simonwillison.net/tags/security/", "feed": "https://simonwillison.net/tags/security.atom" },
+    { "name": "Embrace The Red", "url": "https://embracethered.com/blog/", "feed": "https://embracethered.com/blog/index.xml" },
+    { "name": "Daniel Miessler", "url": "https://danielmiessler.com/blog/", "feed": "https://danielmiessler.com/feed/" },
+    { "name": "TLDRSec", "url": "https://tldrsec.com/", "feed": "https://tldrsec.com/feed.xml" },
+    { "name": "One Useful Thing", "url": "https://www.oneusefulthing.org/", "feed": "https://www.oneusefulthing.org/feed" },
+    { "name": "The Zvi", "url": "https://thezvi.substack.com/", "feed": "https://thezvi.substack.com/feed" },
+    { "name": "Cognitive Revolution", "url": "https://www.cognitiverevolution.ai/", "feed": "https://www.cognitiverevolution.ai/feed" },
+    { "name": "Joseph Thacker", "url": "https://josephthacker.com/", "feed": "https://josephthacker.com/feed.xml" },
+    { "name": "Arcanum Sec", "url": "https://arcanum-sec.com/" },
+    { "name": "Melanie Mitchell", "url": "https://melaniemitchell.me/" },
+    { "name": "Brian Christian", "url": "https://brianchristian.org/" },
+    { "name": "Tom Rocc", "url": "https://tomrocc.medium.com/feed" }
+  ],
+  "hipaa": [
+    { "name": "HIPAA Journal Breaches", "url": "https://www.hipaajournal.com/hipaa-breaches/", "feed": "https://www.hipaajournal.com/feed/" },
+    { "name": "HIPAA Journal Healthcare Cybersecurity", "url": "https://www.hipaajournal.com/category/healthcare-cybersecurity/", "feed": "https://www.hipaajournal.com/category/healthcare-cybersecurity/feed/" },
+    { "name": "Baker Law", "url": "https://www.bakerlaw.com/" },
+    { "name": "Lexology My Newsfeed", "url": "https://www.lexology.com/mynewsfeed" },
+    { "name": "The Record Healthcare", "url": "https://therecord.media/", "feed": "https://therecord.media/feed" },
+    { "name": "SecurityWeek Healthcare", "url": "https://www.securityweek.com/", "feed": "https://www.securityweek.com/feed/" }
+  ],
+  "cve": [
+    { "name": "CISA Known Exploited Vulnerabilities", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", "kevJson": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" },
+    { "name": "CISA Cybersecurity Advisories", "url": "https://www.cisa.gov/news-events/cybersecurity-advisories", "feed": "https://www.cisa.gov/cybersecurity-advisories/all.xml" },
+    { "name": "SANS Internet Storm Center", "url": "https://isc.sans.edu/", "feed": "https://isc.sans.edu/rssfeed.xml" },
+    { "name": "The Hacker News", "url": "https://thehackernews.com/", "feed": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/", "feed": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "SecurityWeek", "url": "https://www.securityweek.com/", "feed": "https://www.securityweek.com/feed/" }
+  ]
+}

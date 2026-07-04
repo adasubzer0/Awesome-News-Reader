@@ -1,0 +1,15 @@
+{
+  "name": "awesome-news-reader",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily cybersecurity, HIPAA breach, and CVE news digest with RTF export.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/run-tests.js"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "appName": "Awesome News Reader",
+  "timezone": "America/Boise",
+  "maxStoriesPerSource": 8,
+  "lookbackDays": 7
+}

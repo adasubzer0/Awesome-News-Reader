@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Awesome News Reader</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="icon" href="/logo.png" type="image/png">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img class="logo" src="/logo.png" alt="" onerror="this.remove()">
+        <div>
+          <p class="eyebrow" id="categoryLabel">Daily security digest</p>
+          <h1 id="pageTitle">Awesome News Reader</h1>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="refreshButton" type="button">Refresh</button>
+        <button id="publishButton" type="button">Generate RTF</button>
+        <button id="latestButton" type="button" class="ghost">Latest RTF</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="tabs category-tabs" aria-label="Categories">
+        <button class="tab category-tab active" type="button" data-category="cybersecurity">Cybersecurity</button>
+        <button class="tab category-tab" type="button" data-category="hipaa">HIPAA / Healthcare</button>
+        <button class="tab category-tab" type="button" data-category="cve">CVE / KEV</button>
+      </section>
+
+      <section class="status-strip" aria-live="polite">
+        <span id="statusText">Loading stories...</span>
+        <span id="countText">0 stories</span>
+      </section>
+
+      <section class="tabs" aria-label="Views">
+        <button class="tab active" type="button" data-view="current">Current</button>
+        <button class="tab" type="button" data-view="selected">Selected</button>
+        <button class="tab" type="button" data-view="history">Published History</button>
+      </section>
+
+      <section id="storyList" class="story-list" aria-label="Stories"></section>
+    </main>
+
+    <template id="storyTemplate">
+      <article class="story">
+        <div class="story-main">
+          <div class="story-head">
+            <span class="severity"></span>
+            <span class="source"></span>
+            <span class="published-date"></span>
+          </div>
+          <h2></h2>
+          <p class="summary"></p>
+          <p class="software"></p>
+          <a class="source-link" target="_blank" rel="noreferrer">Open source</a>
+        </div>
+        <button class="toggle" type="button"></button>
+      </article>
+    </template>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

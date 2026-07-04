@@ -1,0 +1,30 @@
+{
+  "trackedSoftware": [
+    "Microsoft Windows",
+    "Microsoft Exchange",
+    "Microsoft 365",
+    "Azure",
+    "Active Directory",
+    "Entra ID",
+    "Okta",
+    "Cisco",
+    "Palo Alto Networks",
+    "Fortinet",
+    "Ivanti",
+    "VMware",
+    "Citrix",
+    "MOVEit",
+    "Progress",
+    "Apache",
+    "OpenSSL",
+    "Linux Kernel",
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "OpenAI",
+    "Anthropic",
+    "Google Gemini",
+    "Kubernetes",
+    "Docker"
+  ]
+}
